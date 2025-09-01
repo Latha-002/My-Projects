@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="watch specs">
+  <title>Galaxy Smartwatch Technical Specifications</title>
+  <refbody>
+    <section>
+      <title>Specifications</title>
+      <simpletable>
+        <sthead>
+          <stentry>Features</stentry>
+          <stentry>Details</stentry>
+        </sthead>
+        <strow>
+          <stentry>Display</stentry>
+          <stentry>1.4" Super AMOLED 9450x450)</stentry>
+        </strow>
+        <strow>
+          <stentry>Battery</stentry>
+          <stentry>Up to 40 hours</stentry>
+        </strow>
+        <strow>
+          <stentry>Connecting</stentry>
+          <stentry>Bluetooth 5.3, wi-fi, LTE (optional)</stentry>
+        </strow>
+        <strow>
+          <stentry>OS</stentry>
+          <stentry>Android 8.0+ with 1.5 GB RAM</stentry>
+        </strow>
+      </simpletable>
+    </section>
+  </refbody>
+</reference>

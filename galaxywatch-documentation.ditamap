@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map title="Galaxy Smartwatch User Guide">
+  <topicref href="galaxywatch-overview.xml" navtitle="Overview"/>
+  <topicref href="connect-watch.xml" navtitle="Connecting Your Watch"/>
+  <topicref href="watch-specs.xml" navtitle="Specifications"/>
+</map>

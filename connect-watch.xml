@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="connect watch-task">
+  <title>Pairing Galaxy smartwatch with your phone</title>
+  <taskbody>
+    <steps>
+      <step><cmd>Install Galaxy Wearable app from the Google Play Store.</cmd></step>
+      <step><cmd>Enable Bluetooth, ensure Bluetooth is turned on for both your phone and the Galaxy watch.</cmd></step>
+      <step><cmd>Open the app and launch the Galaxy Wearable app on your phone.</cmd></step>
+      <step><cmd>Tap start <b>Add device</b> verify the pairing code and confirm the pairing code on both devices.</cmd></step>
+      <step><cmd>Tap <b>Pair</b> to complete the connection.</cmd></step>
+    </steps>
+  </taskbody>
+</task>
